@@ -47,7 +47,7 @@ const TXT={
 };
 /* pieces of index.html (filled in by js/site-fill.js) */
 const HTML={
-  nav:"<a class=\"brand\" href=\"./\" aria-label=\"Palabras home\"><svg class=\"gi\" aria-hidden=\"true\"><use href=\"#gi-guitar\"/></svg><b class=\"lw\" data-en=\"words\">Palabras</b><span>Español</span></a><a class=\"langsw alllang\" href=\"../linguae/\" title=\"Linguae: every language site, with one account\">All languages</a><a class=\"langsw\" href=\"../verba/\" title=\"Same account, separate XP: practice Latin on Verba\">Latin ↗</a>",
+  nav:"<a class=\"brand\" href=\"./\" aria-label=\"Palabras home\"><svg class=\"gi\" aria-hidden=\"true\"><use href=\"#gi-guitar\"/></svg><b class=\"lw\" data-en=\"words\">Palabras</b><span>Español</span></a>",
   boardTitle:"Spanish leaderboard",
   heroP:"Sentences built fresh from Spanish I through AP Spanish. Earn XP, keep your streak alive, and ask Felicísimo when you're stuck.",
   heroBubble:"<span class=\"lw\" tabindex=\"0\" data-en=\"hello!\">¡Hola</span>! I'm <span class=\"lw\" tabindex=\"0\" data-en=\"super happy (my name; feliz means happy)\">Felicísimo</span>, Fēlix's Spanish cousin. Pick some topics and <span class=\"lw\" tabindex=\"0\" data-en=\"let's go!\">¡vamos!</span>",
