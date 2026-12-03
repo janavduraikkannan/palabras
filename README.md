@@ -8,7 +8,7 @@ Part of **[Linguae](https://janavduraikkannan.github.io/linguae/)**, the home pa
 
 Palabras is the Spanish sister site of [Verba](https://janavduraikkannan.github.io/verba/) (Latin). It builds fresh Spanish sentences from the topics you pick, then has you translate the whole sentence, English to Spanish or Spanish to English. It checks your answer, tells you exactly what went wrong, and lets you ask Felicísimo, an AI tutor, questions about the grammar along the way.
 
-> **Privacy, in short:** Palabras does not keep your practice on a server: it runs in your browser, and your AI requests and AI key go to the AI company you chose, through the Palabras relay (a small Cloudflare Worker that saves nothing; you can switch it off), and nothing else about you is saved anywhere unless you make an account (apart from an anonymous visitor count: a scrambled random ID, never tied to your account or anything you do). If you do, your account and anything you put on the leaderboard are stored with Google Firebase, are **not encrypted**, and **are not private**. Read the full [Privacy Statement](PRIVACY.md) before making an account.
+> **Privacy, in short:** Palabras does not keep your practice on a server: it runs in your browser, and your AI requests and AI key go to the AI company you chose, through the Palabras relay (a small Cloudflare Worker that saves nothing; you can switch it off), and nothing else about you is saved anywhere unless you make an account (apart from an anonymous visitor count: a scrambled random ID, never tied to your account or anything you do, and a single question only if you press Send report on it, which is optional). If you do, your account and anything you put on the leaderboard are stored with Google Firebase, are **not encrypted**, and **are not private**. Read the full [Privacy Statement](PRIVACY.md) before making an account.
 
 ## What it does
 
@@ -24,6 +24,7 @@ Palabras is the Spanish sister site of [Verba](https://janavduraikkannan.github.
 - **Charts for each sentence** (the tenses and pronouns it uses) and a vocabulary list, shown by default and easy to hide.
 - **Vosotros optional.** Ustedes is always used and accepted; tick "Use vosotros" to practice the forms used in Spain too.
 - **XP, levels and streaks**, from Estudiante to Leyenda, and a Corona for finishing AP Spanish.
+- **Report a problem.** When an answer is marked wrong, a button lets you send that one question, with details the owner needs to fix it, to the person who runs the site. Nothing is sent unless you press Send report. The button is on by default only so you have the choice, and the gear (Settings) turns it off.
 
 ## Accounts are shared with Verba
 

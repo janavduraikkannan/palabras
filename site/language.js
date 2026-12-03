@@ -79,7 +79,7 @@ function resultLine(r,model,why,order,e2l,inp){
   if(r.ok&&!r.macron)li=`<li class="ok"><b class="ok">Correct.</b> ${model}</li>`;
   else if(r.ok)li=`<li class="mac"><b class="ok">Correct</b>, <b class="mac">but check the accents.</b> With every accent mark: ${model}</li>`;
   else if(r.essential)li=`<li class="bad"><b class="bad">Incorrect: an accent mark matters here.</b> <span class="la">${esc(r.essential.join(', '))}</span> is a different form. The answer is ${model}</li>`;
-  else li=`<li class="bad"><b class="bad">${r.empty?'No answer given.':'Incorrect.'}</b>${why}${why?'<br>':' '}One correct answer: ${model}${order}${r.empty?'':'<br><button class="btn quiet" id="override">Count my answer as correct</button>'}</li>`;
+  else li=`<li class="bad"><b class="bad">${r.empty?'No answer given.':'Incorrect.'}</b>${why}${why?'<br>':' '}One correct answer: ${model}${order}</li>`;
   return li;
 }
 /* js/check.js: typing helpers in the answer box and the question box, and the letter buttons */
